@@ -1,5 +1,4 @@
 name: Sync Cuelinks Offers
-name: Sync Cuelinks Offers
 
 on:
   schedule:
